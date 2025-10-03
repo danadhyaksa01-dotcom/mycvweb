@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #0d0d0d;
+  color: #f0f0f0;
+}
+
+header {
+  background: linear-gradient(to right, #1f1f1f, #333);
+  color: #f0f0f0;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  padding: 2rem;
+  background: #1a1a1a;
+}
+
+.profile img {
+  width: 150px;
+  border-radius: 50%;
+  margin-right: 2rem;
+  border: 3px solid #4e54c8;
+}
+
+.profile h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.skills, .experience, .contact {
+  padding: 2rem;
+  background: #1a1a1a;
+  margin: 1rem 0;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(78, 84, 200, 0.3);
+  animation: fadeInUp 1s ease forwards;
+}
+
+.skills h2, .experience h2, .contact h2 {
+  font-weight: 700;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  border-left: 5px solid #4e54c8;
+  padding-left: 0.5rem;
+}
+
+/* Animasi masuk */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Skills */
+.skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.skills li {
+  background: linear-gradient(to right, #4e54c8, #8f94fb);
+  color: white;
+  padding: 0.8rem 1.2rem;
+  border-radius: 30px;
+  font-weight: 500;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+.skills li:hover {
+  transform: scale(1.05);
+}
+
+/* Experience */
+.job {
+  position: relative;
+  margin-left: 1rem;
+  padding-left: 1rem;
+  border-left: 2px dashed #4e54c8;
+  margin-bottom: 2rem;
+}
+
+.job::before {
+  content: '💼';
+  position: absolute;
+  left: -1.5rem;
+  top: 0;
+  font-size: 1.2rem;
+}
+
+.job h3 {
+  font-weight: 600;
+  color: #8f94fb;
+}
+
+.job p {
+  color: #ccc;
+  margin: 0.3rem 0;
+}
+
+/* Contact */
+.contact p {
+  font-size: 1rem;
+  margin: 0.5rem 0;
+  color: #ddd;
+}
+
+.contact p::before {
+  content: '📧 ';
+  margin-right: 0.5rem;
+  color: #8f94fb;
+}
+.contact p:nth-child(3)::before {
+  content: '🔗 ';
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #111;
+  color: #aaa;
+}
